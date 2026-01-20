@@ -1,0 +1,7 @@
+{
+  "name": "Madina Aviation & IT Point",
+  "description": "Premium offline-first management system for Aviation and IT service businesses, featuring sales tracking, application management, and a robust due (Baki) system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
